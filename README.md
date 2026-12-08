@@ -1,6 +1,6 @@
 # 🌾 AgriSmart AI — Precision Agriculture & Deep Neural Crop Recommendation Platform
 
-**LIVE DEMO:** agrismart-ai-vt8k.onrender.com (Wait for 50 seconds if it says Server is waking up.)
+**LIVE DEMO:** [agrismart-ai-vt8k.onrender.com](url) (Wait for 50 seconds if it says Server is waking up.)
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16%2B-orange.svg?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
